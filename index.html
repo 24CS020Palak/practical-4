@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Portal – Dynamic Content</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Interactive Portal</h1>
+    <p>Dynamic FAQs • Popups • Sliders • Dark Mode</p>
+  </header>
+
+  <!-- Popup Notification -->
+  <div id="popup" class="popup">
+    <span id="popup-text">🎉 Welcome to the Student Portal!</span>
+    <div id="progress"></div>
+  </div>
+
+  <!-- FAQ Section -->
+  <section class="faq-section">
+    <h2>Frequently Asked Questions</h2>
+    <div id="faq-container" class="faq-container">
+      <!-- FAQs load here dynamically -->
+    </div>
+  </section>
+
+  <!-- Image Slider -->
+  <section class="slider">
+    <div class="slides fade">
+      <img src="https://picsum.photos/id/1015/800/400" alt="1">
+    </div>
+    <div class="slides fade">
+      <img src="https://picsum.photos/id/1000/800/400" alt="2">
+    </div>
+    <div class="slides fade">
+      <img src="https://picsum.photos/id/1035/800/400" alt="3">
+    </div>
+
+    <!-- Slider Buttons -->
+    <button class="slide-btn prev" id="prev">❮</button>
+    <button class="slide-btn next" id="next">❯</button>
+  </section>
+
+  <!-- Theme Toggle Button -->
+  <button id="themeBtn" class="theme-toggle">🌙</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
